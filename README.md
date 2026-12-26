@@ -2,7 +2,10 @@
 
 Herramienta de pipeline desarrollada por **[Miichi Estudio](https://miichi-estudio.com)** para fusionar secuencias de exposición RAW (`.DNG`) capturadas en set con cámaras 360° y generar mapas de iluminación HDRI físicamente calibrados en **32-bit float**, listos para producción 3D y VFX.
 
-![Interfaz de HDRI Creator](HDRI_CREATOR_01.jpeg)
+![Interfaz de Fusión y Calibración](HDRI_CREATOR_01.jpeg)
+
+![Interfaz de Generación y Exportación HDRI](HDRI_CREATOR_02.jpeg)
+
 
 ## Características principales
 - **Procesamiento RAW nativo (`.DNG`):** Lectura directa de secuencias *bracketing* (ej. Insta360 X3 de 9 exposiciones) conservando el rango dinámico lineal real capturado en locación.
