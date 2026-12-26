@@ -40,4 +40,4 @@ Esta herramienta se encuentra en **fase Beta** y forma parte de nuestro flujo di
 - Descripción o captura del problema.
 
 ---
-Desarrollado en Bogotá, Colombia por **[Miichi Estudio](https://miichi-estudio.com)** · Especialistas en 3D, VFX y Producción Audiovisual.
+Desarrollado en Bogotá, Colombia por **[Miichi Post S.A.S.](https://miichi-estudio.com)** · Especialistas en 3D, VFX y Producción Audiovisual.
