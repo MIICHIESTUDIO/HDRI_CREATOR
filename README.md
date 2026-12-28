@@ -6,6 +6,8 @@ Herramienta de pipeline desarrollada por **[Miichi Estudio](https://miichi-estud
 
 ![Interfaz de Generación y Exportación HDRI](HDRI_CREATOR_02.jpeg)
 
+![Interfaz de Visualización por mapa de calor fotométrico](HDRI_CREATOR_07.jpeg)
+
 
 ## Características principales
 - **Procesamiento RAW nativo (`.DNG`):** Lectura directa de secuencias *bracketing* (ej. Insta360 X3 de 9 exposiciones) conservando el rango dinámico lineal real capturado en locación.
