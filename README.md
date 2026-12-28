@@ -17,7 +17,7 @@ Herramienta de pipeline desarrollada por **[Miichi Estudio](https://miichi-estud
 - **Compatibilidad:** Optimizado para **Arnold, V-Ray, Octane y Blender**.
 
 ## Descarga e instalación (Windows 10/11)
-1. Ve a la sección **[Releases](../../releases)** en la barra lateral derecha de este repositorio (o descarga desde [Miichi Estudio]([https://miichi-estudio.com](https://www.miichi-estudio.com/assets/pages/Software.html).
+1. Ve a la sección **Releases** en la barra lateral derecha de este repositorio (o descarga desde [Miichi Estudio](https://miichi-estudio.com)).
 2. Descarga el archivo **`.ZIP`** de la última versión beta.
 3. Extrae el contenido y ejecuta el instalador o el ejecutable principal.
 
