@@ -20,6 +20,7 @@ Herramienta de pipeline desarrollada por **[Miichi Estudio](https://miichi-estud
 1. Ve a la sección **Releases** en la barra lateral derecha de este repositorio (o descarga desde la página oficial de [HDRI Creator en Miichi Estudio](https://www.miichi-estudio.com/assets/pages/Software.html)).
 2. Descarga el archivo **`.ZIP`** de la última versión beta.
 3. Extrae el contenido y ejecuta el instalador o el ejecutable principal.
+4. Actualizar el software después de instalar
 
 ## Configuración recomendada en motores 3D
 
