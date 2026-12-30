@@ -6,7 +6,7 @@ Herramienta de pipeline desarrollada por **[Miichi Estudio](https://miichi-estud
 
 ![Interfaz de Generación y Exportación HDRI](HDRI_CREATOR_02.jpeg)
 
-![Interfaz de Visualización por mapa de calor fotométrico](HDRI_CREATOR_07.jpg)
+![Interfaz de Visualización por mapa de calor fotométrico](HDRI_CREATOR_09.jpg)
 
 
 ## Características principales
